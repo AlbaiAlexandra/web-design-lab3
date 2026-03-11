@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Alexandra-Cornelia Albai</title>
+    <style>
+        /* This makes your skip link visible when you press Tab */
+        .skip-link:focus {
+            position: static !important;
+            width: auto !important;
+            height: auto !important;
+            overflow: visible !important;
+            background-color: #f0f0f0;
+            padding: 5px;
+            border: 1px solid #000;
+        }
+        /* Basic spacing for the form fields */
+        fieldset {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        .form-hint {
+            font-size: 0.9em;
+            color: #666;
+            font-style: italic;
+        }
+
+        input[type="text"], input[type="email"], input[type="tel"], textarea {
+            width: 100%;
+            max-width: 400px;
+        }
+
+        /* Added some basic table spacing */
+        table {
+            margin-top: 30px;
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 8px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;">Skip to main content</a>
+
+    <header>
+        <h1>Alexandra-Cornelia Albai's Web Design Hub</h1>
+        <p>Contact and Feedback Form</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact Me</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <section>
+            <h2>Get in Touch</h2>
+            <p>If you have any questions about my Web Design projects, please use the form below.</p>
+
+            <form action="#" method="post" aria-label="Contact form">
+
+                <fieldset>
+                    <legend>Your Details</legend>
+
+                    <label for="full-name">Full Name (required)</label>
+                    <input type="text" id="full-name" name="name" required>
+
+                    <label for="user-email">Email (required)</label>
+                    <input type="email" id="user-email" name="email" required>
+
+                    <label for="user-phone">Phone (optional)</label>
+                    <input type="tel" id="user-phone" name="phone"
+                           pattern="[0-9\s\-+]+" title="Please enter digits, spaces, or hyphens.">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Your Message</legend>
+
+                    <label for="msg-subject">Subject (required)</label>
+                    <input type="text" id="msg-subject" name="subject" required aria-describedby="subject-hint">
+                    <p id="subject-hint" class="form-hint">Example: Lab 2 question, website feedback, etc.</p>
+
+                    <label for="msg-body">Message (required)</label>
+                    <textarea id="msg-body" name="message" rows="5" required></textarea>
+                </fieldset>
+
+                <fieldset>
+                    <legend>How did you hear about my Hub?</legend>
+
+                    <input type="radio" id="hear-class" name="discovery" value="class">
+                    <label for="hear-class" style="display:inline;">From the Web Design Class</label><br>
+
+                    <input type="radio" id="hear-github" name="discovery" value="github">
+                    <label for="hear-github" style="display:inline;">Through GitHub</label><br>
+
+                    <input type="radio" id="hear-other" name="discovery" value="other">
+                    <label for="hear-other" style="display:inline;">Other sources</label>
+                </fieldset>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <section>
+            <hr>
+            <h2>Received Messages Log</h2>
+            <table border="1">
+                <caption>Record of Recently Received Messages</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">ID</th>
+                        <th scope="col">Sender Name</th>
+                        <th scope="col">Email Address</th>
+                        <th scope="col">Message Content</th>
+                        <th scope="col">Date Received</th>
+                        <th scope="col">Priority</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Mihai Enescu</td>
+                        <td><a href="mailto:mihai.e@example.ro">mihai.e@example.ro</a></td>
+                        <td>Could you explain the use of Git in Lab 3?</td>
+                        <td>2026-03-01</td>
+                        <td>High</td>
+                    </tr>
+                    <tr>
+                        <td>102</td>
+                        <td rowspan="2">Elena Popa</td>
+                        <td rowspan="2"><a href="mailto:elena.p@provider.com">elena.p@provider.com</a></td>
+                        <td>I liked the sunset photo on your homepage.</td>
+                        <td>2026-03-05</td>
+                        <td>Low</td>
+                    </tr>
+                    <tr>
+                        <td>103</td>
+                        <td>Wait, which camera did you use for it?</td>
+                        <td>2026-03-06</td>
+                        <td>Medium</td>
+                    </tr>
+                    <tr>
+                        <td>104</td>
+                        <td>Andrei Radu</td>
+                        <td><a href="mailto:andrei.r@university.com">andrei.r@university.com</a></td>
+                        <td>The contact form works perfectly. Cheers!</td>
+                        <td>2026-03-10</td>
+                        <td>Low</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Alexandra-Cornelia Albai · Web Design Course · Semester 2, 2026</p>
+    </footer>
+
+</body>
+</html>
